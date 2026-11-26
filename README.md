@@ -69,7 +69,8 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
             alt="Spring Boot Employee Management"
           />
         </a>
-      </td><td width="50%" align="center">
+      </td>
+      <td width="50%" align="center">
         <h4>GitHubActions-01</h4>
         <small>Java CI/CD project using GitHub Actions and Jenkins.</small>
         <br><br>
@@ -85,6 +86,69 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
   </table>
 
 </div>
+
+
+
+### Cloud Projects
+
+<div align="center">
+  <table width="90%">
+    <tr>
+      <td width="50%" align="center">
+        <h4>AWS Production VPC & Multi-Tier Architecture</h4>
+        <small>
+          Designed a highly available AWS infrastructure using Custom VPC,
+          Public & Private Subnets, NAT Gateways, Application Load Balancer,
+          EC2 Auto Scaling Group and Bastion Host across multiple AZs.
+        </small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/aws-projects/tree/main/project01">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=aws-projects&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="AWS VPC Architecture"
+          />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <h4>AWS S3 Static Website Hosting</h4>
+        <small>
+          Hosted a static website using Amazon S3 with bucket policies,
+          public access configuration, static website hosting and
+          S3 storage management.
+        </small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/aws-projects/tree/main/project02">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=aws-projects&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="AWS S3 Static Website"
+          />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <h4>AWS CloudWatch Alarm & SNS Notifications</h4>
+        <small>
+          Configured EC2 CPU utilization monitoring with Amazon CloudWatch
+          alarms and Amazon SNS email notifications to detect
+          high CPU utilization and trigger automated alerts.
+        </small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/aws-projects/tree/main/project05">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=aws-projects&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="AWS CloudWatch and SNS"
+          />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 
 ---
 
