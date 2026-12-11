@@ -111,18 +111,16 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
         </a>
       </td>
       <td width="50%" align="center">
-        <h4>AWS S3 Static Website Hosting</h4>
+        <h4>Static Website Hosting on Amazon S3 with CloudFront</h4>
         <small>
-          Hosted a static website using Amazon S3 with bucket policies,
-          public access configuration, static website hosting and
-          S3 storage management.
+          Hosted a static website using Amazon S3 and Amazon CloudFront, configured bucket policies, blocked public access, implemented Origin Access Control (OAC), and enabled secure HTTPS delivery through global edge locations.
         </small>
         <br><br>
-        <a href="https://github.com/vamshikrishnamsiva/aws-projects/tree/main/project02">
+        <a href="https://github.com/vamshikrishnamsiva/aws-projects/tree/main/project07">
           <img
             src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=aws-projects&theme=merko&hide_border=true&bg_color=0D1117"
             width="350"
-            alt="AWS S3 Static Website"
+            alt="AWS S3 Static Website with cloudfront"
           />
         </a>
       </td>
