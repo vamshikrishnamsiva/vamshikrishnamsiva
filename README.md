@@ -52,48 +52,27 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
 
 ---
 
-### Featured Work / Projects
-
-<div align="center">
-
-  <table width="90%">
-    <tr>
-      <td width="50%" align="center">
-        <h4>Spring Boot Employee Management</h4>
-        <small>RESTful employee management backend built with Spring Boot and PostgreSQL.</small>
-        <br><br>
-        <a href="https://github.com/vamshikrishnamsiva/springboot-employee-management-backend">
-          <img
-            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=springboot-employee-management-backend&theme=merko&hide_border=true&bg_color=0D1117"
-            width="350"
-            alt="Spring Boot Employee Management"
-          />
-        </a>
-      </td>
-      <td width="50%" align="center">
-        <h4>GitHubActions-01</h4>
-        <small>Java CI/CD project using GitHub Actions and Jenkins.</small>
-        <br><br>
-        <a href="https://github.com/vamshikrishnamsiva/GithubActions-01">
-          <img
-            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=GithubActions-01&theme=merko&hide_border=true&bg_color=0D1117"
-            width="350"
-            alt="GitHubActions-01"
-          />
-        </a>
-      </td>
-    </tr>
-  </table>
-
-</div>
-
-
-
-### Cloud Projects
+### Projects
 
 <div align="center">
   <table width="90%">
     <tr>
+      <td width="50%" align="center">
+        <h4>ZeroClickInfraDeploy (Ongoing)</h4>
+        <small>
+          Modular Terraform infrastructure on AWS featuring a custom Multi-AZ VPC,
+          public &amp; private subnets, NAT Gateway, Bastion Host, Security Groups,
+          EC2 instances, and S3 remote state with native locking.
+        </small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/zeroclickinfradeploy">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=zeroclickinfradeploy&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="ZeroClickInfraDeploy"
+          />
+        </a>
+      </td>
       <td width="50%" align="center">
         <h4>AWS Production VPC & Multi-Tier Architecture</h4>
         <small>
@@ -110,6 +89,8 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
           />
         </a>
       </td>
+    </tr>
+    <tr>
       <td width="50%" align="center">
         <h4>Static Website Hosting on Amazon S3 with CloudFront</h4>
         <small>
@@ -124,8 +105,6 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
           />
         </a>
       </td>
-    </tr>
-    <tr>
       <td width="50%" align="center">
         <h4>AWS CloudWatch Alarm & SNS Notifications</h4>
         <small>
@@ -143,10 +122,35 @@ Computer Science graduate and Java Backend Developer & DevOps enthusiast with ha
         </a>
       </td>
     </tr>
+    <tr>
+      <td width="50%" align="center">
+        <h4>GitHubActions-01</h4>
+        <small>Java CI/CD project using GitHub Actions and Jenkins.</small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/GithubActions-01">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=GithubActions-01&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="GitHubActions-01"
+          />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <h4>Spring Boot Employee Management (Archived)</h4>
+        <small>RESTful employee management backend built with Spring Boot and PostgreSQL.</small>
+        <br><br>
+        <a href="https://github.com/vamshikrishnamsiva/springboot-employee-management-backend">
+          <img
+            src="https://readme-stats-mocha-one.vercel.app/api/pin/?username=vamshikrishnamsiva&repo=springboot-employee-management-backend&theme=merko&hide_border=true&bg_color=0D1117"
+            width="350"
+            alt="Spring Boot Employee Management"
+          />
+        </a>
+      </td>
+    </tr>
   </table>
 </div>
 
----
 
 ---
 
